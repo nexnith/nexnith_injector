@@ -1,0 +1,5 @@
+﻿  main.cpp
+  std_inject.cpp
+  Generating Code...
+LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/OPT:ICF' specification
+  injector.vcxproj -> G:\nexnith_injector\build\injector.exe
